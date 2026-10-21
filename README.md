@@ -19,11 +19,11 @@
 
 ### 🎀 currently learning
 
-<img src="https://img.shields.io/badge/HTML-learning-F4B8D0?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS-learning-B9A3E3?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-exploring-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
-
-<br><br>
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML-learning-F4B8D0?style=for-the-badge&logo=html5&logoColor=white" alt="HTML"/>
+  <img src="https://img.shields.io/badge/CSS-learning-B9A3E3?style=for-the-badge&logo=css3&logoColor=white" alt="CSS"/>
+  <img src="https://img.shields.io/badge/GitHub-exploring-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</p>
 
 ### 💗 a little reminder
 
