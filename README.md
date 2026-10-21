@@ -1,6 +1,6 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=F4B8D0&height=180&section=header&text=lariidev&fontSize=60&fontColor=ffffff&fontAlignY=35&desc=learning%20to%20code%20%26%20creating%20cool%20things&descAlignY=55&descSize=14" width="100%" alt="lariidev banner"/>
+  <img src="./lariidev_pixel_banner.png" width="100%" alt="lariidev pixel art banner"/>
+</div>
 
 <br>
 
