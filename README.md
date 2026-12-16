@@ -1,6 +1,11 @@
 
 <div align="center">
 
+ <img src="./lariidev_pixel_banner.png" width="100%" alt="lariidev pixel art banner"/>
+</div>
+
+<br>
+
 ### ୨୧ hi, welcome to my little corner of code ♡
 
 *Connecting education, inclusion and technology,  
