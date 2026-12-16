@@ -1,31 +1,41 @@
+
 <div align="center">
-
-<img src="./lariidev_pixel_banner.png" width="100%" alt="lariidev pixel art banner"/>
-
-<br><br>
 
 ### ୨୧ hi, welcome to my little corner of code ♡
 
-🌸 beginner developer learning something new every day
+*Connecting education, inclusion and technology,  
+one line of code at a time.*
 
-💻 exploring programming and building my first projects
+🎓 Pedagogue graduated from UFRJ
 
-🦋 turning ideas into code, one step at a time
+🌸 Aspiring developer learning something new every day
+
+💻 Exploring programming and building my first projects
+
+🦋 Passionate about education, accessibility and inclusive technology
 
 <br>
 
-<img src="https://img.shields.io/badge/status-learning-F4B8D0?style=flat-square&labelColor=0D1117" alt="Learning status"/>
-<img src="https://img.shields.io/badge/vibe-dev%20girl-B9A3E3?style=flat-square&labelColor=0D1117" alt="Dev girl"/>
+![Status](https://img.shields.io/badge/status-learning-F4B8D0?style=flat-square&labelColor=0D1117)
+![Vibe](https://img.shields.io/badge/vibe-dev%20girl-B9A3E3?style=flat-square&labelColor=0D1117)
 
-<br><br>
+<br>
 
 ### 🎀 currently learning
 
-<img src="https://img.shields.io/badge/HTML-learning-F4B8D0?style=for-the-badge&logo=html5&logoColor=white" alt="HTML"/>
-<img src="https://img.shields.io/badge/CSS-learning-B9A3E3?style=for-the-badge&logo=css3&logoColor=white" alt="CSS"/>
-<img src="https://img.shields.io/badge/GitHub-exploring-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+![HTML](https://img.shields.io/badge/HTML-learning-F4B8D0?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-learning-B9A3E3?style=for-the-badge&logo=css3&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-exploring-0D1117?style=for-the-badge&logo=github&logoColor=white)
 
-<br><br>
+<br>
+
+### 🌷 my interests
+
+Educational technology · Accessibility
+
+Inclusive education · Web development
+
+<br>
 
 ### 💗 a little reminder
 
@@ -33,8 +43,9 @@
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=F4B8D0&height=3&section=footer" width="70%" alt="pink divider"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=F4B8D0&height=3&section=footer" width="70%">
 
 ♡ thanks for stopping by ♡
 
 </div>
+
