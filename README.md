@@ -1,15 +1,15 @@
 
+
 <div align="center">
 
- <img src="./lariidev_pixel_banner.png" width="100%" alt="lariidev pixel art banner"/>
-</div>
+<img src="./lariidev_pixel_banner.png" width="100%" alt="lariidev pixel art banner"/>
 
 <br>
 
 ### ୨୧ hi, welcome to my little corner of code ♡
 
-*Connecting education, inclusion and technology,  
-one line of code at a time.*
+*Connecting education, inclusion and technology,*  
+*one line of code at a time.*
 
 🎓 Pedagogue graduated from UFRJ
 
@@ -53,4 +53,5 @@ Inclusive education · Web development
 ♡ thanks for stopping by ♡
 
 </div>
+
 
